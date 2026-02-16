@@ -29,7 +29,7 @@ interface Attendance {
     user_id: string;
     meal: string;
     scan_time: string;
-    profiles?: { full_name: string };
+    profiles?: any;
 }
 
 export default function AdminDashboard() {
